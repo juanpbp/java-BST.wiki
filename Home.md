@@ -24,10 +24,15 @@ cara penggunaannya adalah pertama akan muncul menu, lalu ketik angka ingin melak
 ![](https://juanpbp.files.wordpress.com/2020/06/10.png)
 ![](https://juanpbp.files.wordpress.com/2020/06/11.png)
 ![](https://juanpbp.files.wordpress.com/2020/06/12.png)
+delete suatu nilai dalam BST
 ![](https://juanpbp.files.wordpress.com/2020/06/13.png)
+delete suatu nilai yang tidak ada dalam BST
 ![](https://juanpbp.files.wordpress.com/2020/06/14.png)
+mencari suatu nilai dalam BST - ditemukan
 ![](https://juanpbp.files.wordpress.com/2020/06/17.png)
+mencari suatu nilai dalam BST - tidak ditemukan
 ![](https://juanpbp.files.wordpress.com/2020/06/16.png)
+semua isi BST dihapus, dan menghentikan program dengan pilihan “n”.
 
 gambar output program juga bisa dilihat di blog penulis di https://juanpbp.wordpress.com/2020/03/18/output-bst-uas/
 Terimakasih.
